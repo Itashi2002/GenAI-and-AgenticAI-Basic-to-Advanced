@@ -1,0 +1,11 @@
+{
+    "cSpell.words": [
+        "dotenv",
+        "genai"
+    ],
+    "python.analysis.extraPaths": [
+        "./google-gemini/gemini"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": []
+}
